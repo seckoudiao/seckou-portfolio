@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seckou DIAO - Portfolio Professionnel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+</head>
+
+<body class="light-mode">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Seckou DIAO</a>
+            <ul class="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#apropos" class="nav-link">À propos</a></li>
+                <li><a href="#cursus" class="nav-link">Cursus</a></li>
+                <li><a href="#competences" class="nav-link">Compétences</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+                <li><a href="#projets" class="nav-link">Projets</a></li>
+                <li><a href="#experiences" class="nav-link">Expériences</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li>
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Changer de thème">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section Accueil -->
+    <section id="accueil" class="section accueil">
+        <div class="accueil-container">
+            <div class="accueil-text">
+                <h1 class="anim-gauche">Seckou <span class="highlight">DIAO</span></h1>
+                <h2 class="anim-gauche-delay">Étudiant en Master 1 Systèmes et Réseaux</h2>
+                <p class="anim-gauche-delay-2">Passionné par l'informatique, spécialisé en réseaux et sécurité.
+                    Actuellement à l'Université Alioune Diop de Bambey.</p>
+                <div class="boutons-accueil anim-gauche-delay-3">
+                    <a href="#contact" class="btn">Me contacter</a>
+                    <a href="#apropos" class="btn btn-secondaire">En savoir plus</a>
+                </div>
+            </div>
+            <div class="accueil-img anim-droite">
+                <div class="img-container">
+                    <img src="assets/img/me.jpg" alt="Photo de Seckou DIAO">
+                    <div class="img-overlay">
+                        <div class="img-text">Développeur & Administrateur Réseau</div>
+                    </div>
+                </div>
+                <div class="info-bulle">
+                    <p><i class="fas fa-map-marker-alt"></i> Thies, Sénégal</p>
+                    <p><i class="fas fa-birthday-cake"></i> 23 ans</p>
+                </div>
+            </div>
+        </div>
+        <div class="reseaux-accueil">
+            <a href="https://wa.me/221761849640" target="_blank" class="reseau-icon" title="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+            <a href="mailto:seckoudiao04@gmail.com" class="reseau-icon" title="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://linkedin.com/in/seckoudiao" target="_blank" class="reseau-icon" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="assets/pdf/MonCv.pdf" download class="reseau-icon btn-cv" title="Télécharger mon CV">
+                <i class="fas fa-download"></i> CV
+            </a>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="apropos" class="section apropos">
+        <div class="section-titre">
+            <h2>À <span class="highlight">propos</span></h2>
+            <p>Qui suis-je ?</p>
+        </div>
+        <div class="apropos-container">
+            <div class="apropos-img anim-gauche">
+                <img src="assets/img/me.jpg" alt="Seckou DIAO">
+                <div class="apropos-stats">
+                    <div class="stat">
+                        <h4>7+</h4>
+                        <p>Projets</p>
+                    </div>
+                    <div class="stat">
+                        <h4>2+</h4>
+                        <p>Années d'expérience</p>
+                    </div>
+                    <div class="stat">
+                        <h4>1</h4>
+                        <p>Certification</p>
+                    </div>
+                </div>
+            </div>
+            <div class="apropos-text anim-droite">
+                <h3>Étudiant passionné par l'informatique, spécialisé en réseaux et sécurité</h3>
+                <p>Je m'appelle Seckou DIAO, j'ai 23 ans et je vis à Thies, Sénégal. Actuellement en Master 1 Systèmes
+                    et Réseaux à l'Université Alioune Diop de Bambey, je me passionne pour les technologies de
+                    l'information, particulièrement les réseaux informatiques et la cybersécurité.</p>
+                <p>Mon objectif est de devenir un expert en sécurité des systèmes et réseaux, capable de concevoir,
+                    mettre en œuvre et sécuriser des infrastructures informatiques robustes pour les entreprises.</p>
+                <div class="infos-perso">
+                    <div class="info-item">
+                        <span>Âge :</span>
+                        <p>23 ans</p>
+                    </div>
+                    <div class="info-item">
+                        <span>Ville :</span>
+                        <p>Thies, Sénégal</p>
+                    </div>
+                    <div class="info-item">
+                        <span>Email :</span>
+                        <p>seckoudiao04@gmail.com</p>
+                    </div>
+                    <div class="info-item">
+                        <span>Téléphone :</span>
+                        <p>+221 76 184 96 40</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Cursus Universitaires -->
+    <section id="cursus" class="section cursus">
+        <div class="section-titre">
+            <h2>Cursus <span class="highlight">Universitaires</span></h2>
+            <p>Mon parcours académique</p>
+        </div>
+        <div class="timeline">
+            <div class="timeline-item anim-gauche">
+                <div class="timeline-date">2025 - Présent</div>
+                <div class="timeline-content">
+                    <h3>Master 1 Systèmes et Réseaux</h3>
+                    <h4>Université Alioune Diop de Bambey</h4>
+                    <p>Spécialisation en administration systèmes et réseaux, sécurité informatique et virtualisation.
+                    </p>
+                    <div class="timeline-badges">
+                        <span class="badge">Réseaux</span>
+                        <span class="badge">Sécurité</span>
+                        <span class="badge">Virtualisation</span>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline-item anim-droite">
+                <div class="timeline-date">2021 - 2024</div>
+                <div class="timeline-content">
+                    <h3>Licence en Informatique</h3>
+                    <h4>Université Alioune Diop de Bambey</h4>
+                    <p>Formation générale en informatique avec spécialisation en systèmes, réseaux et
+                        télécommunications. Mémoire de licence : "SYSTEME IOT DE SURVEILLANCE DES SOLS AVEC TRANSMISSION
+                        VIA LORA".</p>
+                    <div class="timeline-badges">
+                        <span class="badge">IoT</span>
+                        <span class="badge">LoRa</span>
+                        <span class="badge">Systèmes Embarqués</span>
+                    </div>
+                    <a href="assets/pdf/Projet_memoire_licence.pdf" class="btn-pdf" download>
+                        <i class="fas fa-file-pdf"></i> Télécharger le mémoire
+                    </a>
+                </div>
+            </div>
+            <div class="timeline-item anim-gauche">
+                <div class="timeline-date">2021</div>
+                <div class="timeline-content">
+                    <h3>Baccalauréat Scientifique</h3>
+                    <h4>Lycée Jules Sagna de Thies</h4>
+                    <p>Baccalauréat Série S2</p>
+                    <div class="timeline-badges">
+                        <span class="badge">Mathématiques</span>
+                        <span class="badge">Physique</span>
+                        <span class="badge">Sciences</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Compétences -->
+    <section id="competences" class="section competences">
+        <div class="section-titre">
+            <h2>Mes <span class="highlight">Compétences</span></h2>
+            <p>Domaines d'expertise et technologies maîtrisées</p>
+        </div>
+        <div class="competences-container">
+            <div class="categorie-competence anim-gauche">
+                <div class="categorie-titre">
+                    <i class="fas fa-network-wired"></i>
+                    <h3>Réseaux</h3>
+                </div>
+                <div class="competences-icons">
+                    <div class="competence-icon" title="Cisco">
+                        <i class="devicon-cisco-plain colored"></i>
+                        <span>Cisco</span>
+                    </div>
+                    <div class="competence-icon" title="pfSense">
+                        <i class="fas fa-fire-alt"></i>
+                        <span>pfSense</span>
+                    </div>
+                    <div class="competence-icon" title="DNS">
+                        <i class="fas fa-sitemap"></i>
+                        <span>DNS</span>
+                    </div>
+                    <div class="competence-icon" title="DHCP">
+                        <i class="fas fa-wifi"></i>
+                        <span>DHCP</span>
+                    </div>
+                    <div class="competence-icon" title="TCP/IP">
+                        <i class="fas fa-project-diagram"></i>
+                        <span>TCP/IP</span>
+                    </div>
+                </div>
+                <ul class="liste-competences">
+                    <li>Configuration routeurs/switches</li>
+                    <li>Routage statique et dynamique</li>
+                    <li>VLAN et inter-VLAN routing</li>
+                    <li>WiFi et réseaux sans fil</li>
+                    <li>TCP/IP, DNS, DHCP</li>
+                </ul>
+            </div>
+            <div class="categorie-competence anim-haut">
+                <div class="categorie-titre">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Sécurité</h3>
+                </div>
+                <div class="competences-icons">
+                    <div class="competence-icon" title="Firewall">
+                        <i class="fas fa-fire"></i>
+                        <span>Firewall</span>
+                    </div>
+                    <div class="competence-icon" title="IDS/IPS">
+                        <i class="fas fa-shield-virus"></i>
+                        <span>IDS/IPS</span>
+                    </div>
+                    <div class="competence-icon" title="Cryptographie">
+                        <i class="fas fa-lock"></i>
+                        <span>Cryptographie</span>
+                    </div>
+                    <div class="competence-icon" title="SSL/TLS">
+                        <i class="fas fa-key"></i>
+                        <span>SSL/TLS</span>
+                    </div>
+                    <div class="competence-icon" title="VPN">
+                        <i class="fas fa-user-shield"></i>
+                        <span>VPN</span>
+                    </div>
+                </div>
+                <ul class="liste-competences">
+                    <li>Pare-feu (Firewall)</li>
+                    <li>Détection d'intrusion</li>
+                    <li>Cryptographie</li>
+                    <li>Sécurité des réseaux</li>
+                    <li>Audit de sécurité</li>
+                </ul>
+            </div>
+            <div class="categorie-competence anim-droite">
+                <div class="categorie-titre">
+                    <i class="fas fa-code"></i>
+                    <h3>Programmation</h3>
+                </div>
+                <div class="competences-icons">
+                    <div class="competence-icon" title="Java">
+                        <i class="devicon-java-plain colored"></i>
+                        <span>Java</span>
+                    </div>
+                    <div class="competence-icon" title="C">
+                        <i class="devicon-c-plain colored"></i>
+                        <span>C</span>
+                    </div>
+                    <div class="competence-icon" title="HTML/CSS">
+                        <i class="devicon-html5-plain colored"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="competence-icon" title="Bash">
+                        <i class="devicon-bash-plain colored"></i>
+                        <span>Bash</span>
+                    </div>
+                    <div class="competence-icon" title="PHP">
+                        <i class="devicon-php-plain colored"></i>
+                        <span>PHP</span>
+                    </div>
+                </div>
+                <ul class="liste-competences">
+                    <li>Java</li>
+                    <li>Language C</li>
+                    <li>HTML/CSS</li>
+                    <li>Bash/Shell scripting</li>
+                    <li>PHP</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Certifications -->
+    <section id="certifications" class="section certifications">
+        <div class="section-titre">
+            <h2>Mes <span class="highlight">Certifications</span></h2>
+            <p>Certifications et formations complémentaires</p>
+        </div>
+        <div class="certifications-container">
+            <div class="certification-item anim-gauche">
+                <div class="certification-icon">
+                    <i class="fab fa-nvidia" style="color: #76b900;"></i>
+                </div>
+                <div class="certification-content">
+                    <h3>Fundamentals of Deep Learning</h3>
+                    <p class="certification-organisme">NVIDIA</p>
+                    <p class="certification-date">Obtenue le 30 novembre 2025</p>
+                    <p class="certification-desc">Certification démontrant la compétence dans les fondamentaux du Deep Learning, incluant les architectures de réseaux neuronaux, l'entraînement des modèles et les applications pratiques.</p>
+                    <div class="certification-actions">
+                        <a href="https://learn.nvidia.com/certificates?id=FF0Qz-v1Ti23IBOxLNEi3g" target="_blank" class="btn-verification">
+                            <i class="fas fa-external-link-alt"></i> Vérifier en ligne
+                        </a>
+                        <a href="assets/pdf/certifications/My Learning _ NVIDIA.pdf" class="btn-certificat" download>
+                            <i class="fas fa-download"></i> Télécharger le certificat
+                        </a>
+                    </div>
+                    <div class="certification-id">
+                        <small>ID: FF0Qz-v1Ti23IBOxLNEi3g</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Projets Académiques -->
+    <section id="projets" class="section projets">
+        <div class="section-titre">
+            <h2>Projets <span class="highlight">Académiques</span></h2>
+            <p>Travaux pratiques et rapports</p>
+        </div>
+        <div class="projets-container">
+            <div class="projet-categorie">
+                <h3>Rapports de TP</h3>
+                <div class="liste-projets" id="liste-tp">
+                    <!-- Les TP seront générés par JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Expériences -->
+    <section id="experiences" class="section experiences">
+        <div class="section-titre">
+            <h2>Expériences <span class="highlight">Professionnelles</span></h2>
+            <p>Mon parcours professionnel</p>
+        </div>
+        <div class="experience-container anim-gauche">
+            <div class="experience-logo">
+                <i class="fas fa-chalkboard-teacher"></i>
+            </div>
+            <div class="experience-details">
+                <h3>Formateur en informatique</h3>
+                <h4>CMK Services - Thies</h4>
+                <div class="experience-date">2022 - Présent</div>
+                <p>Formation en bureautique (Word, Excel, PowerPoint) et initiation à l'informatique pour des groupes de
+                    10 à 20 apprenants.</p>
+                <p>Conception de supports pédagogiques et évaluation des compétences acquises.</p>
+                <div class="experience-skills">
+                    <span class="skill-tag">Formation</span>
+                    <span class="skill-tag">Bureautique</span>
+                    <span class="skill-tag">Pédagogie</span>
+                    <span class="skill-tag">Support Utilisateur</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Contact -->
+    <section id="contact" class="section contact">
+        <div class="section-titre">
+            <h2>Me <span class="highlight">Contacter</span></h2>
+            <p>Restons en contact</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info anim-gauche">
+                <h3>Mes coordonnées</h3>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Adresse</h4>
+                        <p>Thies, Sénégal</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>seckoudiao04@gmail.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Téléphone</h4>
+                        <p>+221 76 184 96 40</p>
+                    </div>
+                </div>
+                <div class="reseaux-contact">
+                    <a href="https://wa.me/221761849640" target="_blank" class="reseau-icon" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                    <a href="mailto:seckoudiao04@gmail.com" class="reseau-icon" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/seckoudiao" target="_blank" class="reseau-icon" title="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/seckoudiao" target="_blank" class="reseau-icon" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="contact-form anim-droite">
+                <h3>Envoyez-moi un message</h3>
+                <form id="form-contact">
+                    <div class="form-group">
+                        <input type="text" id="nom" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Votre email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="sujet" placeholder="Sujet" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Votre message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>© 2025 Seckou DIAO - Tous droits réservés.</p>
+            <div class="footer-links">
+                <a href="assets/pdf/MonCv.pdf" download class="btn-cv-footer">
+                    <i class="fas fa-download"></i> Télécharger mon CV
+                </a>
+                <button id="back-to-top" class="back-to-top" title="Retour en haut">
+                    <i class="fas fa-arrow-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal pour visualiser les PDF -->
+    <div id="pdf-modal" class="pdf-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <iframe id="pdf-viewer" src="" frameborder="0"></iframe>
+            <div class="modal-actions">
+                <a id="download-pdf" class="btn" download>
+                    <i class="fas fa-download"></i> Télécharger
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
